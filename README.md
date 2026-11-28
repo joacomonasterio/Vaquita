@@ -1,1 +1,2 @@
-aaa
+# Vaquita
+es una app para que las personas y sus grupos de amigos puedan organizar sus gastos en viajes, comidas, etc. Ya que un problema real es cuanto puso cada uno, la gente se olvida o simplemente no se toma en serio. 
