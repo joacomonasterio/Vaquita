@@ -26,6 +26,24 @@ Las personas no siempre saben con exactitud cuánto le deben a sus amigos. En vi
 - Notificaciones.
 - Simplificar deudas para minimizar transferencias.
 
+## Entidades 
+```
+Usuario:    nombre, email, hash de la contraseña
+Grupo:      nombre, código de invitación (para el link)
+Integrante: usuario, grupo, fecha en que se unió
+Gasto:      grupo, quién pagó, descripción, monto, moneda, fecha
+Parte:      gasto, usuario, monto que le toca
+Pago:       grupo, quién paga, a quién, monto, moneda, fecha
+```
+## Relaciones
+
+- Un usuario puede ser integrante de muchos grupos, y un grupo tiene muchos integrantes (se conectan con Integrante).
+- Un grupo tiene muchos gastos; cada gasto pertenece a un solo grupo.
+- Cada gasto lo pagó un solo usuario; un usuario puede haber pagado muchos gastos.
+- Un gasto tiene varias partes; cada parte pertenece a un gasto.
+- Cada parte es de un usuario; un usuario puede tener muchas partes.
+- Cada pago lo hace un usuario y lo recibe un usuario.
+- Un grupo tiene varios pagos; cada pago pertenece a un grupo.
 ## Preguntas abiertas
 
 - Si alguien reenvía el link de invitación a otras personas, ¿cualquiera que lo abra puede entrar al grupo? ¿El link debería vencer?
